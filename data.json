@@ -1,0 +1,341 @@
+{
+  "season": 2026,
+  "team": {
+    "name": "#YaQueSubimos Endurance Team",
+    "shortName": "#YaQueSubimos",
+    "teamId": 179128,
+    "rawTeamId": -179128,
+    "mascotTagline": "Powered by Choco Power",
+    "logoPath": "assets/yqs-logo.jpg",
+    "mascotPath": "assets/choco-mascot.png"
+  },
+  "totals": {
+    "eventsCount": 4,
+    "enduranceHours": 58,
+    "laps": 1875,
+    "incidents": 201,
+    "incidentsPer100Laps": 10.72,
+    "netPositionsGained": 17,
+    "positivePositionsGained": 19,
+    "bestClassFinish": 4,
+    "bestClassFinishLabel": "P4 de clase",
+    "bestClassEvents": [
+      "Sebring 12",
+      "Petit Le Mans"
+    ],
+    "bestSingleGain": 16,
+    "bestSingleGainEvent": "Spa-Francorchamps 12h"
+  },
+  "events": [
+    {
+      "id": "daytona-24",
+      "subsessionId": 82795335,
+      "name": "Daytona 24",
+      "shortName": "Daytona 24H",
+      "series": "2026 24 Hours of Daytona Presented by VCO",
+      "dateLabel": "17–18 Ene 2026",
+      "durationHours": 24,
+      "track": "Daytona International Speedway — Road Course",
+      "isMulticlass": true,
+      "car": "Dallara P217",
+      "carNumber": "555",
+      "carClass": "Dallara P217",
+      "eventSof": 2273,
+      "classSof": 2244,
+      "totalEntries": 59,
+      "classEntries": 12,
+      "startGlobal": 20,
+      "finishGlobal": 14,
+      "startClass": 8,
+      "finishClass": 6,
+      "startUsed": 8,
+      "finishUsed": 6,
+      "gainUsed": 2,
+      "startLabel": "P8 de clase",
+      "finishLabel": "P6 de clase",
+      "laps": 814,
+      "incidents": 44,
+      "incPer100Laps": 5.41,
+      "avgLapFormatted": "1:46.218",
+      "bestLapFormatted": "1:38.771",
+      "drivers": [
+        {
+          "custId": 616942,
+          "name": "Adrián López Veiga",
+          "laps": 278,
+          "incidents": 18,
+          "avgLapFormatted": "1:46.921",
+          "bestLapFormatted": "1:39.383",
+          "iRatingDelta": 3
+        },
+        {
+          "custId": 27356,
+          "name": "Álvaro Vázquez García",
+          "laps": 277,
+          "incidents": 13,
+          "avgLapFormatted": "1:46.565",
+          "bestLapFormatted": "1:38.771",
+          "iRatingDelta": 3
+        },
+        {
+          "custId": 416310,
+          "name": "Sergio Martínez de la Cruz",
+          "laps": 259,
+          "incidents": 13,
+          "avgLapFormatted": "1:42.530",
+          "bestLapFormatted": "1:38.819",
+          "iRatingDelta": 3
+        }
+      ]
+    },
+    {
+      "id": "sebring-12",
+      "subsessionId": 84555349,
+      "name": "Sebring 12",
+      "shortName": "Sebring 12H",
+      "series": "2026 12 Hours of Sebring Presented by VCO",
+      "dateLabel": "28 Mar 2026",
+      "durationHours": 12,
+      "track": "Sebring International Raceway — International",
+      "isMulticlass": true,
+      "car": "Dallara P217",
+      "carNumber": "555",
+      "carClass": "Dallara P217",
+      "eventSof": 2573,
+      "classSof": 2360,
+      "totalEntries": 58,
+      "classEntries": 13,
+      "startGlobal": 17,
+      "finishGlobal": 11,
+      "startClass": 5,
+      "finishClass": 4,
+      "startUsed": 5,
+      "finishUsed": 4,
+      "gainUsed": 1,
+      "startLabel": "P5 de clase",
+      "finishLabel": "P4 de clase",
+      "laps": 365,
+      "incidents": 29,
+      "incPer100Laps": 7.95,
+      "avgLapFormatted": "1:58.716",
+      "bestLapFormatted": "1:53.028",
+      "drivers": [
+        {
+          "custId": 27356,
+          "name": "Álvaro Vázquez García",
+          "laps": 133,
+          "incidents": 13,
+          "avgLapFormatted": "1:56.769",
+          "bestLapFormatted": "1:53.028",
+          "iRatingDelta": 18
+        },
+        {
+          "custId": 616942,
+          "name": "Adrián López Veiga",
+          "laps": 132,
+          "incidents": 12,
+          "avgLapFormatted": "1:58.195",
+          "bestLapFormatted": "1:54.291",
+          "iRatingDelta": 17
+        },
+        {
+          "custId": 416310,
+          "name": "Sergio Martínez de la Cruz",
+          "laps": 100,
+          "incidents": 4,
+          "avgLapFormatted": "1:57.205",
+          "bestLapFormatted": "1:53.431",
+          "iRatingDelta": 13
+        }
+      ]
+    },
+    {
+      "id": "petit-le-mans",
+      "subsessionId": 88918810,
+      "name": "Petit Le Mans",
+      "shortName": "Petit Le Mans 10H",
+      "series": "2026 Petit Le Mans Presented by VCO",
+      "dateLabel": "26 Sep 2026",
+      "durationHours": 10,
+      "track": "Road Atlanta — Full Course",
+      "isMulticlass": true,
+      "car": "Dallara P217",
+      "carNumber": "555",
+      "carClass": "Dallara P217",
+      "eventSof": 2321,
+      "classSof": 2233,
+      "totalEntries": 60,
+      "classEntries": 13,
+      "startGlobal": 19,
+      "finishGlobal": 10,
+      "startClass": 2,
+      "finishClass": 4,
+      "startUsed": 2,
+      "finishUsed": 4,
+      "gainUsed": -2,
+      "startLabel": "P2 de clase",
+      "finishLabel": "P4 de clase",
+      "laps": 398,
+      "incidents": 82,
+      "incPer100Laps": 20.6,
+      "avgLapFormatted": "1:30.626",
+      "bestLapFormatted": "1:13.186",
+      "drivers": [
+        {
+          "custId": 416310,
+          "name": "Sergio Martínez de la Cruz",
+          "laps": 158,
+          "incidents": 35,
+          "avgLapFormatted": "1:22.768",
+          "bestLapFormatted": "1:13.186",
+          "iRatingDelta": 17
+        },
+        {
+          "custId": 27356,
+          "name": "Álvaro Vázquez García",
+          "laps": 125,
+          "incidents": 21,
+          "avgLapFormatted": "1:26.758",
+          "bestLapFormatted": "1:13.534",
+          "iRatingDelta": 13
+        },
+        {
+          "custId": 616942,
+          "name": "Adrián López Veiga",
+          "laps": 115,
+          "incidents": 26,
+          "avgLapFormatted": "1:34.994",
+          "bestLapFormatted": "1:24.915",
+          "iRatingDelta": 12
+        }
+      ]
+    },
+    {
+      "id": "spa-12h",
+      "subsessionId": 90438649,
+      "name": "Spa-Francorchamps 12h",
+      "shortName": "Spa 12H",
+      "series": "2026 Creventic 992 Endurance Cup",
+      "dateLabel": "28–29 Nov 2026",
+      "durationHours": 12,
+      "track": "Circuit de Spa-Francorchamps — Endurance",
+      "isMulticlass": false,
+      "car": "Porsche 911 Cup (992.2)",
+      "carNumber": "30",
+      "carClass": "Porsche 911 Cup (992.2)",
+      "eventSof": 2548,
+      "classSof": 2652,
+      "totalEntries": 56,
+      "classEntries": 56,
+      "startGlobal": 40,
+      "finishGlobal": 24,
+      "startClass": 40,
+      "finishClass": 24,
+      "startUsed": 40,
+      "finishUsed": 24,
+      "gainUsed": 16,
+      "startLabel": "P40 (Monoclase)",
+      "finishLabel": "P24 (Monoclase)",
+      "laps": 298,
+      "incidents": 46,
+      "incPer100Laps": 15.44,
+      "avgLapFormatted": "2:25.452",
+      "bestLapFormatted": "2:18.916",
+      "drivers": [
+        {
+          "custId": 416310,
+          "name": "Sergio Martínez de la Cruz",
+          "laps": 120,
+          "incidents": 20,
+          "avgLapFormatted": "2:21.319",
+          "bestLapFormatted": "2:19.158",
+          "iRatingDelta": 8
+        },
+        {
+          "custId": 27356,
+          "name": "Álvaro Vázquez García",
+          "laps": 89,
+          "incidents": 8,
+          "avgLapFormatted": "2:20.523",
+          "bestLapFormatted": "2:18.916",
+          "iRatingDelta": 5
+        },
+        {
+          "custId": 1518012,
+          "name": "Bertran Guasch Parera",
+          "laps": 89,
+          "incidents": 18,
+          "avgLapFormatted": "2:23.564",
+          "bestLapFormatted": "2:21.318",
+          "iRatingDelta": 5
+        }
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "custId": 416310,
+      "name": "Sergio Martínez de la Cruz",
+      "role": "Maratoniano del equipo",
+      "eventsCount": 4,
+      "events": [
+        "Daytona 24",
+        "Sebring 12",
+        "Petit Le Mans",
+        "Spa-Francorchamps 12h"
+      ],
+      "totalLaps": 637,
+      "lapsSharePct": 34.0,
+      "totalIncidents": 72,
+      "incPer100Laps": 11.3,
+      "totalIRatingDelta": 41
+    },
+    {
+      "custId": 27356,
+      "name": "Álvaro Vázquez García",
+      "role": "Manos limpias & Vuelta rápida",
+      "eventsCount": 4,
+      "events": [
+        "Daytona 24",
+        "Sebring 12",
+        "Petit Le Mans",
+        "Spa-Francorchamps 12h"
+      ],
+      "totalLaps": 624,
+      "lapsSharePct": 33.3,
+      "totalIncidents": 55,
+      "incPer100Laps": 8.81,
+      "totalIRatingDelta": 39
+    },
+    {
+      "custId": 616942,
+      "name": "Adrián López Veiga",
+      "role": "Especialista LMP2",
+      "eventsCount": 3,
+      "events": [
+        "Daytona 24",
+        "Sebring 12",
+        "Petit Le Mans"
+      ],
+      "totalLaps": 525,
+      "lapsSharePct": 28.0,
+      "totalIncidents": 56,
+      "incPer100Laps": 10.67,
+      "totalIRatingDelta": 32
+    },
+    {
+      "custId": 1518012,
+      "name": "Bertran Guasch Parera",
+      "role": "Refuerzo Porsche Cup en Spa",
+      "eventsCount": 1,
+      "events": [
+        "Spa-Francorchamps 12h"
+      ],
+      "totalLaps": 89,
+      "lapsSharePct": 4.7,
+      "totalIncidents": 18,
+      "incPer100Laps": 20.22,
+      "totalIRatingDelta": 5
+    }
+  ]
+}
